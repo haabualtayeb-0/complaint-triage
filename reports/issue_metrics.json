@@ -1,0 +1,92 @@
+{
+  "model": "BAAI/bge-base-en-v1.5 embeddings -> neural network (1 hidden layer, 4 heads)",
+  "training_data": "real CFPB complaint narratives (archived public copy, CC0)",
+  "n_train": 176314,
+  "n_tune": 44940,
+  "n_final_fit": 221254,
+  "periods": {
+    "train": [
+      "2017-04-24",
+      "2022-04-01"
+    ],
+    "tune": [
+      "2022-04-01",
+      "2022-07-01"
+    ]
+  },
+  "labels": {
+    "product": 10,
+    "sub_product": 49,
+    "issue": 114,
+    "sub_issue": 282
+  },
+  "grid": [
+    {
+      "hidden": 512,
+      "dropout": 0.3,
+      "epochs": 28,
+      "tune_log_loss_product_plus_issue": 1.3431457083833416
+    },
+    {
+      "hidden": 1024,
+      "dropout": 0.3,
+      "epochs": 15,
+      "tune_log_loss_product_plus_issue": 1.3347912040298948
+    },
+    {
+      "hidden": 1024,
+      "dropout": 0.5,
+      "epochs": 28,
+      "tune_log_loss_product_plus_issue": 1.327096011621633
+    }
+  ],
+  "chosen": {
+    "hidden": 1024,
+    "dropout": 0.5,
+    "epochs": 28
+  },
+  "temperature": {
+    "product": 1.0,
+    "sub_product": 1.0,
+    "issue": 1.05,
+    "sub_issue": 1.05
+  },
+  "company_prior_grid": [
+    {
+      "weight": 0.0,
+      "product_top1": 0.90625
+    },
+    {
+      "weight": 0.25,
+      "product_top1": 0.9075
+    },
+    {
+      "weight": 0.5,
+      "product_top1": 0.90675
+    },
+    {
+      "weight": 1.0,
+      "product_top1": 0.903
+    }
+  ],
+  "company_prior_weight": 0.25,
+  "tune_period": {
+    "n": 44940,
+    "product_top1": 0.9051846906987094,
+    "product_top3": 0.9865153538050734,
+    "issue_top1": 0.6817311971517579,
+    "issue_top3": 0.8815086782376502,
+    "issue_top1_when_product_given": 0.7331108144192257,
+    "mean_product_confidence": 0.9018006920814514
+  },
+  "tune_period_outside_credit_reporting": {
+    "n": 12725,
+    "product_top1": 0.7631434184675835,
+    "product_top3": 0.9577210216110019,
+    "issue_top1": 0.5102554027504912,
+    "issue_top3": 0.7070333988212181,
+    "issue_top1_when_product_given": 0.6394499017681728,
+    "mean_product_confidence": 0.8037313222885132
+  },
+  "test": "reports/real_eval_metrics.json (real complaints from 2022-07-01 on)"
+}

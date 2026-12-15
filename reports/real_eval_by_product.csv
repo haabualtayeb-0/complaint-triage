@@ -1,0 +1,12 @@
+product,n,product_top1,issue_top1,issue_top1_given_product,company_top1,company_named_share,mean_negativity
+Checking or savings account,300,0.813,0.543,0.657,0.677,0.65,0.522
+Credit card,300,0.637,0.517,0.58,0.623,0.563,0.509
+Credit reporting or other personal consumer reports,300,0.963,0.66,0.677,0.473,0.22,0.605
+Debt collection,300,0.737,0.47,0.62,0.207,0.187,0.586
+Debt or credit management,54,0.0,0.0,0.0,0.333,0.296,0.55
+"Money transfer, virtual currency, or money service",300,0.757,0.42,0.537,0.643,0.627,0.492
+Mortgage,300,0.92,0.647,0.667,0.46,0.433,0.421
+"Payday loan, title loan, personal loan, or advance loan",300,0.41,0.24,0.427,0.227,0.213,0.492
+Prepaid card,300,0.557,0.34,0.59,0.523,0.387,0.517
+Student loan,300,0.803,0.72,0.823,0.6,0.54,0.48
+Vehicle loan or lease,300,0.647,0.423,0.583,0.42,0.437,0.521

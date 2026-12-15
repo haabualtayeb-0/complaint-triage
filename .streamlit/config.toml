@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#6a4ce2"
+backgroundColor = "#f6f5fb"
+secondaryBackgroundColor = "#efedf8"
+textColor = "#191919"
+borderColor = "#e6e3f1"
+showWidgetBorder = true
+baseRadius = "0.7rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,122 @@
+{
+  "eval_set": "real_eval.parquet: 3,054 real CFPB narratives, 2022-07-01 to 2024-01-09 (archived public narratives, CC0); weighted to the real product mix",
+  "all": {
+    "n": 3054,
+    "product_top1": 0.8944702890132713,
+    "product_top3": 0.9847562924631253,
+    "issue_top1": 0.6138082866899005,
+    "issue_top3": 0.8880113880381597,
+    "issue_top1_when_product_given": 0.6587233604393283,
+    "company_top1": 0.4747273911359876,
+    "company_top3": 0.7978694335903124
+  },
+  "outside_credit_reporting": {
+    "n": 2754,
+    "product_top1": 0.7343259522011695,
+    "product_top3": 0.9493063140581007,
+    "issue_top1": 0.5063872255489021,
+    "issue_top3": 0.7283502203803537,
+    "issue_top1_when_product_given": 0.6169953348435094,
+    "company_top1": 0.4779693399125503,
+    "company_top3": 0.5603598667767105
+  },
+  "company_named_in_text": {
+    "n": 1293,
+    "product_top1": 0.8755962476595549,
+    "product_top3": 0.9866026088774893,
+    "issue_top1": 0.5574304584286062,
+    "issue_top3": 0.8474719099234865,
+    "issue_top1_when_product_given": 0.6316460124368545,
+    "company_top1": 0.9829747702312827,
+    "company_top3": 0.9850251256097108,
+    "share_of_complaints": 0.2879502059351568
+  },
+  "company_not_named": {
+    "n": 1761,
+    "product_top1": 0.9021028789528118,
+    "product_top3": 0.9840096491859711,
+    "issue_top1": 0.6366072642239605,
+    "issue_top3": 0.9044053975146384,
+    "issue_top1_when_product_given": 0.6696733361270963,
+    "company_top1": 0.26919410021115875,
+    "company_top3": 0.7221843894991191
+  },
+  "baselines": {
+    "product_always_credit_reporting": 0.6992977083113318,
+    "company_most_common_for_true_product": 0.25020428063505473,
+    "company_most_common_for_true_product_not_named": 0.26301477191712924
+  },
+  "product_confidence": {
+    "mean_when_correct": 0.9239202639604012,
+    "mean_when_wrong": 0.7195777209154193,
+    "calibration": [
+      {
+        "confidence_bin": "(-0.001, 0.4]",
+        "n": 123,
+        "mean_confidence": 0.3325963389831802,
+        "accuracy": 0.5827441839066357
+      },
+      {
+        "confidence_bin": "(0.4, 0.6]",
+        "n": 469,
+        "mean_confidence": 0.5232939939590295,
+        "accuracy": 0.6005187106530357
+      },
+      {
+        "confidence_bin": "(0.6, 0.8]",
+        "n": 603,
+        "mean_confidence": 0.7101739792029146,
+        "accuracy": 0.6687235612087972
+      },
+      {
+        "confidence_bin": "(0.8, 0.9]",
+        "n": 460,
+        "mean_confidence": 0.857247453958376,
+        "accuracy": 0.8156489686424938
+      },
+      {
+        "confidence_bin": "(0.9, 1.0]",
+        "n": 1399,
+        "mean_confidence": 0.9785443073691145,
+        "accuracy": 0.9681138318479545
+      }
+    ]
+  },
+  "company_confidence_when_not_named": [
+    {
+      "confidence_bin": "(-0.001, 0.2]",
+      "n": 1080,
+      "mean_confidence": 0.10209189434985048,
+      "accuracy": 0.061679446878130505
+    },
+    {
+      "confidence_bin": "(0.2, 0.4]",
+      "n": 511,
+      "mean_confidence": 0.36018191152351287,
+      "accuracy": 0.31173952431238644
+    },
+    {
+      "confidence_bin": "(0.4, 0.6]",
+      "n": 170,
+      "mean_confidence": 0.41705047504083,
+      "accuracy": 0.3366940308858217
+    }
+  ],
+  "tone": {
+    "note": "No sentiment labels exist for complaints: this describes the scores, it is not an accuracy.",
+    "share_negative_own_words": 0.7305829549054811,
+    "share_neutral_own_words": 0.26872506776498756,
+    "share_positive_own_words": 0.0006919773295314535,
+    "share_negative_issue_label": 0.08566427289048474,
+    "negativity_correlation_own_words_vs_label": 0.015856673252275046,
+    "top_emotions": {
+      "neutral": 0.488,
+      "anger": 0.341,
+      "sadness": 0.097,
+      "fear": 0.053,
+      "surprise": 0.014,
+      "disgust": 0.007,
+      "joy": 0.0
+    }
+  }
+}

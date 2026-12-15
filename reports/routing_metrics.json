@@ -1,0 +1,157 @@
+{
+  "test_period": [
+    "2026-06-23",
+    "2026-12-13"
+  ],
+  "n_test": 3815726,
+  "n_test_non_credit_reporting": 290984,
+  "chosen": {
+    "window_months": 12,
+    "strength": 50,
+    "all_top1": 0.3299191294133803,
+    "all_top3": 0.9275964783634884,
+    "non_credit_reporting_top1": 0.166723943584527,
+    "non_credit_reporting_top3": 0.3768214059879581
+  },
+  "baseline_product_only": {
+    "all": {
+      "top1": 0.32793156531679685,
+      "top3": 0.9207820477675808
+    },
+    "non_credit_reporting": {
+      "top1": 0.13230968025733372,
+      "top3": 0.28647279575509305
+    }
+  },
+  "grid": [
+    {
+      "window_months": 12,
+      "strength": 2,
+      "all_top1": 0.3298986876940325,
+      "all_top3": 0.9275592639513425,
+      "non_credit_reporting_top1": 0.16642839468836776,
+      "non_credit_reporting_top3": 0.3763815192587909
+    },
+    {
+      "window_months": 12,
+      "strength": 5,
+      "all_top1": 0.3298992118406825,
+      "all_top3": 0.9275584777313675,
+      "non_credit_reporting_top1": 0.166435267918511,
+      "non_credit_reporting_top3": 0.376371209413576
+    },
+    {
+      "window_months": 12,
+      "strength": 20,
+      "all_top1": 0.3299091706270314,
+      "all_top3": 0.9275694848110163,
+      "non_credit_reporting_top1": 0.16657273252137575,
+      "non_credit_reporting_top3": 0.3765018007862975
+    },
+    {
+      "window_months": 12,
+      "strength": 50,
+      "all_top1": 0.3299191294133803,
+      "all_top3": 0.9275964783634884,
+      "non_credit_reporting_top1": 0.166723943584527,
+      "non_credit_reporting_top3": 0.3768214059879581
+    },
+    {
+      "window_months": 24,
+      "strength": 2,
+      "all_top1": 0.3238990430654612,
+      "all_top3": 0.9252234044058719,
+      "non_credit_reporting_top1": 0.1411898936023974,
+      "non_credit_reporting_top3": 0.34451722431473897
+    },
+    {
+      "window_months": 24,
+      "strength": 5,
+      "all_top1": 0.3238990430654612,
+      "all_top3": 0.925222880259222,
+      "non_credit_reporting_top1": 0.1411898936023974,
+      "non_credit_reporting_top3": 0.3445103510845957
+    },
+    {
+      "window_months": 24,
+      "strength": 20,
+      "all_top1": 0.32389956721211116,
+      "all_top3": 0.9252234044058719,
+      "non_credit_reporting_top1": 0.14119676683254062,
+      "non_credit_reporting_top3": 0.344489731394166
+    },
+    {
+      "window_months": 24,
+      "strength": 50,
+      "all_top1": 0.3238990430654612,
+      "all_top3": 0.9252506600316689,
+      "non_credit_reporting_top1": 0.14116240068182442,
+      "non_credit_reporting_top3": 0.3448471393616144
+    },
+    {
+      "window_months": 48,
+      "strength": 2,
+      "all_top1": 0.3235373818770006,
+      "all_top3": 0.9235634319655027,
+      "non_credit_reporting_top1": 0.13637175927198747,
+      "non_credit_reporting_top3": 0.3227222115305309
+    },
+    {
+      "window_months": 48,
+      "strength": 5,
+      "all_top1": 0.32353240248382614,
+      "all_top3": 0.9235642181854776,
+      "non_credit_reporting_top1": 0.1363064635856267,
+      "non_credit_reporting_top3": 0.32273252137574576
+    },
+    {
+      "window_months": 48,
+      "strength": 20,
+      "all_top1": 0.3235318783371762,
+      "all_top3": 0.9235720803852269,
+      "non_credit_reporting_top1": 0.13629959035548347,
+      "non_credit_reporting_top3": 0.3228321832128227
+    },
+    {
+      "window_months": 48,
+      "strength": 50,
+      "all_top1": 0.32351956089090256,
+      "all_top3": 0.9235749631918015,
+      "non_credit_reporting_top1": 0.13619649190333488,
+      "non_credit_reporting_top3": 0.3228699859786105
+    },
+    {
+      "window_months": null,
+      "strength": 2,
+      "all_top1": 0.32197568693349576,
+      "all_top3": 0.9228387992219567,
+      "non_credit_reporting_top1": 0.13508990185027356,
+      "non_credit_reporting_top3": 0.31313749209578534
+    },
+    {
+      "window_months": null,
+      "strength": 5,
+      "all_top1": 0.321973328273571,
+      "all_top3": 0.9228387992219567,
+      "non_credit_reporting_top1": 0.135058972314629,
+      "non_credit_reporting_top3": 0.31313749209578534
+    },
+    {
+      "window_months": null,
+      "strength": 20,
+      "all_top1": 0.32197568693349576,
+      "all_top3": 0.9228393233686066,
+      "non_credit_reporting_top1": 0.13508990185027356,
+      "non_credit_reporting_top3": 0.3131443653259286
+    },
+    {
+      "window_months": null,
+      "strength": 50,
+      "all_top1": 0.32196572814714686,
+      "all_top3": 0.9228380130019818,
+      "non_credit_reporting_top1": 0.13495931047755202,
+      "non_credit_reporting_top3": 0.31312718225057046
+    }
+  ],
+  "note": "Accuracy with the complaint's true route; in the app the route is itself predicted from text."
+}

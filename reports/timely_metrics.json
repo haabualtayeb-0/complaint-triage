@@ -1,0 +1,169 @@
+{
+  "data": "all complaints in data/complaints/ (rates from every complaint; CatBoost fit on a 10% random share of the training period)",
+  "train_period": [
+    "2017-04-24",
+    "2026-04-28"
+  ],
+  "test_period": [
+    "2026-04-28",
+    "2026-10-13"
+  ],
+  "n_train_period": 14131612,
+  "n_fit": 1413161,
+  "untimely_fit": 7758,
+  "headline": "without_placeholder_and_credit_bureaus",
+  "all_test": {
+    "n": 3532904,
+    "untimely": 15498,
+    "base_rate": 0.004386759447751765,
+    "roc_auc": 0.9977160328767328,
+    "average_precision": 0.8201415101839384,
+    "recall_top_1pct": 0.9025035488450123,
+    "precision_top_1pct": 0.39590704520365705,
+    "recall_top_5pct": 0.9967092528068138,
+    "precision_top_5pct": 0.08744657363638937,
+    "brier": 0.001562296778063843
+  },
+  "without_placeholder_company": {
+    "n": 3530388,
+    "untimely": 12982,
+    "base_rate": 0.0036772162153281738,
+    "roc_auc": 0.9972734289956908,
+    "average_precision": 0.7458524394130123,
+    "recall_top_1pct": 0.8942381759359113,
+    "precision_top_1pct": 0.3288389088745999,
+    "recall_top_5pct": 0.9960714835926667,
+    "precision_top_5pct": 0.07325557022190246,
+    "brier": 0.0015634035040231237
+  },
+  "without_placeholder_and_credit_bureaus": {
+    "n": 380818,
+    "untimely": 12980,
+    "base_rate": 0.03408452331559958,
+    "roc_auc": 0.9749049269118277,
+    "average_precision": 0.7459667759651992,
+    "recall_top_1pct": 0.26317411402157165,
+    "precision_top_1pct": 0.8970588235294118,
+    "recall_top_5pct": 0.8126348228043143,
+    "precision_top_5pct": 0.5539915966386555,
+    "brier": 0.014488327336784351
+  },
+  "companies_unseen_in_training": {
+    "n": 2527,
+    "actual_rate": 0.3640680648990898,
+    "mean_predicted": 0.2566304272119824
+  },
+  "calibration": [
+    {
+      "n": 441299,
+      "mean_predicted": 1.47377532341117e-05,
+      "actual_rate": 0.0
+    },
+    {
+      "n": 441298,
+      "mean_predicted": 1.5375432491168693e-05,
+      "actual_rate": 0.0
+    },
+    {
+      "n": 441299,
+      "mean_predicted": 1.566701658613297e-05,
+      "actual_rate": 2.266037312570389e-06
+    },
+    {
+      "n": 441298,
+      "mean_predicted": 1.5825885374601797e-05,
+      "actual_rate": 2.2660424475071266e-06
+    },
+    {
+      "n": 441298,
+      "mean_predicted": 2.0686170625012134e-05,
+      "actual_rate": 0.0
+    },
+    {
+      "n": 441299,
+      "mean_predicted": 6.12082246699686e-05,
+      "actual_rate": 0.0
+    },
+    {
+      "n": 441298,
+      "mean_predicted": 7.067968703387171e-05,
+      "actual_rate": 0.0
+    },
+    {
+      "n": 110325,
+      "mean_predicted": 8.038350794212871e-05,
+      "actual_rate": 9.064128710627692e-06
+    },
+    {
+      "n": 110325,
+      "mean_predicted": 0.00033219891450121506,
+      "actual_rate": 8.157715839564921e-05
+    },
+    {
+      "n": 110324,
+      "mean_predicted": 0.0016911846803142172,
+      "actual_rate": 0.0018581632283093434
+    },
+    {
+      "n": 110325,
+      "mean_predicted": 0.10578102757509852,
+      "actual_rate": 0.11570360299116247
+    }
+  ],
+  "end_to_end": {
+    "n": 200000,
+    "note": "No company named (worst case): the company is predicted from the true product and issue.",
+    "routing_top1_accuracy": 0.318955,
+    "true_company": {
+      "n": 200000,
+      "untimely": 770,
+      "base_rate": 0.00385,
+      "roc_auc": 0.995554410454275,
+      "average_precision": 0.689665375174133,
+      "recall_top_1pct": 0.8376623376623377,
+      "precision_top_1pct": 0.3225,
+      "recall_top_5pct": 0.9987012987012988,
+      "precision_top_5pct": 0.0769,
+      "brier": 0.0017894375836724236
+    },
+    "predicted_company": {
+      "n": 200000,
+      "untimely": 770,
+      "base_rate": 0.00385,
+      "roc_auc": 0.8649624821797686,
+      "average_precision": 0.1759532962785283,
+      "recall_top_1pct": 0.3220779220779221,
+      "precision_top_1pct": 0.124,
+      "recall_top_5pct": 0.6038961038961039,
+      "precision_top_5pct": 0.0465,
+      "brier": 0.0034397541224406927
+    },
+    "outside_credit_reporting": {
+      "n": 16540,
+      "true_company": {
+        "n": 16540,
+        "untimely": 628,
+        "base_rate": 0.03796856106408706,
+        "roc_auc": 0.9645317858892699,
+        "average_precision": 0.6775770869007743,
+        "recall_top_1pct": 0.2197452229299363,
+        "precision_top_1pct": 0.8363636363636363,
+        "recall_top_5pct": 0.7611464968152867,
+        "precision_top_5pct": 0.5779927448609432,
+        "brier": 0.017988843757386724
+      },
+      "predicted_company": {
+        "n": 16540,
+        "untimely": 628,
+        "base_rate": 0.03796856106408706,
+        "roc_auc": 0.6723275787532064,
+        "average_precision": 0.21363750358704178,
+        "recall_top_1pct": 0.1480891719745223,
+        "precision_top_1pct": 0.5636363636363636,
+        "recall_top_5pct": 0.3248407643312102,
+        "precision_top_5pct": 0.24667472793228537,
+        "brier": 0.033025035305758434
+      }
+    }
+  }
+}

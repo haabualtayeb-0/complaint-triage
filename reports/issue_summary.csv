@@ -1,0 +1,91 @@
+Issue,complaints,top_product,top_company,relief_rate,timely_rate,median_days_to_company,last_12m,prior_12m,share,growth_12m
+Incorrect information on your report,276073,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",0.38934248486791245,0.998424329796829,0.0,122093.0,83289.0,0.4824823092907463,0.465895856595709
+Improper use of your report,113124,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",0.4029337611735045,0.9986298221420742,0.0,41522.0,32570.0,0.19770252344925576,0.2748541602701873
+Problem with a company's investigation into an existing problem,97840,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",0.3872699305150374,0.9984873262469338,0.0,38834.0,25490.0,0.17099125644668844,0.5234994115339349
+Attempts to collect debt not owed,15426,Debt collection,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",0.22483352918135527,0.9759496953195903,0.0,4231.0,3412.0,0.026959435015807602,0.24003516998827656
+Managing an account,7377,Checking or savings account,WELLS FARGO & COMPANY,0.1970050831158126,0.9886132574217161,0.0,1644.0,1315.0,0.012892503054039458,0.25019011406844105
+Written notification about debt,7236,Debt collection,"EQUIFAX, INC.",0.23816136647687822,0.9760917634051962,0.0,1423.0,1928.0,0.012646082702864244,-0.2619294605809128
+Took or threatened to take negative or legal action,4683,Debt collection,ENCORE CAPITAL GROUP INC.,0.16566523605150216,0.9466154174674354,0.0,2032.0,1373.0,0.00818430145073428,0.47997086671522204
+Trouble during payment process,3591,Mortgage,"Shellpoint Partners, LLC",0.06595565534661801,0.9894179894179894,0.0,500.0,364.0,0.006275854475675166,0.37362637362637363
+Problem with a purchase shown on your statement,3581,Credit card,"CITIBANK, N.A.",0.33067955644014785,0.9919017034347948,0.0,991.0,536.0,0.006258377855024441,0.8488805970149254
+False statements or representation,3506,Debt collection,Resurgent Capital Services L.P.,0.18330464716006883,0.966343411294923,0.0,979.0,1137.0,0.006127303200144007,-0.13896218117853998
+Other transaction problem,2202,"Money transfer, virtual currency, or money service","Block, Inc.",0.048836147877681424,0.9922797456857403,0.0,196.0,1616.0,0.0038483518672895334,-0.8787128712871287
+Unable to get your credit report or credit score,2132,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",0.22635135135135134,0.9962476547842402,0.0,608.0,427.0,0.003726015522734462,0.4238875878220141
+Dealing with your lender or servicer,2061,Student loan,MOHELA,0.06467417932386085,0.8393983503153809,0.0,362.0,370.0,0.003601931516114318,-0.021621621621621623
+Struggling to pay mortgage,1968,Mortgage,WELLS FARGO & COMPANY,0.031746031746031744,0.9872967479674797,0.0,306.0,164.0,0.0034393989440625805,0.8658536585365855
+Problem with fraud alerts or security freezes,1823,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,0.2393258426966292,0.9868348875479978,0.0,619.0,426.0,0.0031859879446270753,0.45305164319248825
+Communication tactics,1742,Debt collection,"Portfolio Recovery Associates, LLC",0.2549019607843137,0.9575200918484501,0.0,274.0,335.0,0.0030444273173562066,-0.18208955223880596
+Getting a credit card,1736,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.2953611274221961,0.9902073732718893,0.0,349.0,324.0,0.003033941344965772,0.07716049382716039
+Closing an account,1629,Checking or savings account,JPMORGAN CHASE & CO.,0.1996280223186609,0.9938612645794966,0.0,365.0,310.0,0.00284694150400302,0.17741935483870974
+Fraud or scam,1529,"Money transfer, virtual currency, or money service","Block, Inc.",0.10463576158940398,0.9810333551340745,0.0,307.0,329.0,0.002672175297495775,-0.06686930091185406
+"Other features, terms, or problems",1497,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.2673869007427414,0.9919839679358717,0.0,340.0,225.0,0.0026162501114134567,0.5111111111111111
+Problem with a lender or other company charging your account,1446,Checking or savings account,WELLS FARGO & COMPANY,0.21398305084745764,0.991701244813278,0.0,395.0,296.0,0.0025271193460947618,0.33445945945945943
+Fees or interest,1344,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.3686982693754703,0.9947916666666666,0.0,314.0,211.0,0.002348857815457372,0.48815165876777256
+Credit monitoring or identity theft protection services,1300,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,0.36505460218408736,0.9930769230769231,0.0,231.0,258.0,0.0022719606845941842,-0.10465116279069764
+Problem when making payments,1247,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.24735557363710334,0.9791499599037691,0.0,268.0,149.0,0.0021793345951453442,0.7986577181208054
+Opening an account,1141,Checking or savings account,"BANK OF AMERICA, NATIONAL ASSOCIATION",0.21434898139946856,0.992988606485539,0.0,227.0,201.0,0.0019940824162476647,0.12935323383084585
+Managing the loan or lease,1067,Vehicle loan or lease,ALLY FINANCIAL INC.,0.08372978116079924,0.985941893158388,0.0,246.0,166.0,0.0018647554234323034,0.4819277108433735
+Closing your account,970,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.17745302713987474,0.9948453608247423,0.0,213.0,168.0,0.0016952322031202759,0.2678571428571428
+Problem caused by your funds being low,947,Checking or savings account,NAVY FEDERAL CREDIT UNION,0.23329798515376457,0.989440337909187,0.0,153.0,355.0,0.0016550359756236095,-0.5690140845070423
+Applying for a mortgage or refinancing an existing mortgage,881,Mortgage,WELLS FARGO & COMPANY,0.09567198177676538,0.9648127128263337,0.0,101.0,73.0,0.0015396902793288279,0.3835616438356164
+Struggling to repay your loan,649,Student loan,"Navient Solutions, LLC.",0.03265940902021773,0.8721109399075501,0.0,112.0,142.0,0.0011342326802320196,-0.21126760563380287
+Struggling to pay your loan,644,Vehicle loan or lease,ALLY FINANCIAL INC.,0.08307210031347963,0.9596273291925466,0.0,117.0,75.0,0.0011254943699066573,0.56
+"Advertising and marketing, including promotional offers",643,Credit card,AMERICAN EXPRESS COMPANY,0.28278041074249605,0.9922239502332815,0.0,157.0,96.0,0.001123746707841585,0.6354166666666667
+Unauthorized transactions or other transaction problem,620,"Money transfer, virtual currency, or money service","Block, Inc.",0.16666666666666666,0.9887096774193549,0.0,232.0,173.0,0.0010835504803449185,0.34104046242774566
+Closing on a mortgage,615,Mortgage,WELLS FARGO & COMPANY,0.10361842105263158,0.9560975609756097,0.0,77.0,67.0,0.0010748121700195562,0.14925373134328357
+Charged fees or interest you didn't expect,522,"Payday loan, title loan, personal loan, or advance loan","ENOVA INTERNATIONAL, INC.",0.075,0.9521072796934866,0.0,120.0,113.0,0.0009122795979678186,0.06194690265486735
+Problems at the end of the loan or lease,520,Vehicle loan or lease,ALLY FINANCIAL INC.,0.15369649805447472,0.9826923076923076,0.0,126.0,87.0,0.0009087842738376736,0.4482758620689655
+Trouble using your card,503,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.16532258064516128,1.0,0.0,113.0,87.0,0.000879074018731442,0.29885057471264376
+Repossession,498,Vehicle loan or lease,CREDIT ACCEPTANCE CORPORATION,0.07942973523421588,0.9779116465863453,0.0,210.0,192.0,0.0008703357084060797,0.09375
+Getting a loan or lease,447,Vehicle loan or lease,CREDIT ACCEPTANCE CORPORATION,0.07674943566591422,0.9888143176733781,0.0,81.0,81.0,0.0007812049430873848,0.0
+Money was not available when promised,423,"Money transfer, virtual currency, or money service","Coinbase, Inc.",0.14251781472684086,0.9574468085106383,0.0,81.0,97.0,0.0007392610535256461,-0.1649484536082474
+Trouble using the card,422,Prepaid card,AMERICAN EXPRESS COMPANY,0.29691211401425177,0.9454976303317536,0.0,71.0,89.0,0.0007375133914605737,-0.202247191011236
+"Managing, opening, or closing your mobile wallet account",405,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.16458852867830423,0.9876543209876543,0.0,92.0,57.0,0.000707803136354342,0.6140350877192982
+Threatened to contact someone or share information improperly,404,Debt collection,ENCORE CAPITAL GROUP INC.,0.18316831683168316,0.9554455445544554,0.0,82.0,73.0,0.0007060554742892696,0.12328767123287676
+Problem with a purchase or transfer,396,Prepaid card,"BANK OF AMERICA, NATIONAL ASSOCIATION",0.2423469387755102,0.9494949494949495,0.0,69.0,62.0,0.00069207417776869,0.11290322580645151
+Electronic communications,351,Debt collection,Resurgent Capital Services L.P.,0.20057306590257878,0.9629629629629629,0.0,134.0,130.0,0.0006134293848404297,0.03076923076923066
+Trouble accessing funds in your mobile or digital wallet,252,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.2163265306122449,0.9801587301587301,0.0,119.0,80.0,0.00044041084039825724,0.48750000000000004
+Problem getting a card or closing an account,244,Prepaid card,U.S. BANCORP,0.2674897119341564,0.9590163934426229,0.0,35.0,36.0,0.00042642954387767763,-0.02777777777777779
+Unexpected or other fees,243,Prepaid card,"BANK OF AMERICA, NATIONAL ASSOCIATION",0.20416666666666666,0.9506172839506173,0.0,45.0,50.0,0.0004246818818126052,-0.09999999999999998
+Confusing or missing disclosures,233,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.1222707423580786,0.9914163090128756,0.0,66.0,76.0,0.0004072052611618807,-0.13157894736842102
+Struggling to pay your bill,219,Credit card,CAPITAL ONE FINANCIAL CORPORATION,0.20833333333333334,0.9908675799086758,0.0,39.0,34.0,0.0003827379922508664,0.1470588235294117
+Getting the loan,190,"Payday loan, title loan, personal loan, or advance loan","Affirm Holdings, Inc",0.06417112299465241,0.9578947368421052,0.0,68.0,23.0,0.00033205579236376536,
+Other service problem,183,"Money transfer, virtual currency, or money service","Block, Inc.",0.13966480446927373,0.9781420765027322,0.0,37.0,55.0,0.00031982215790825823,-0.32727272727272727
+Problem with the payoff process at the end of the loan,174,"Payday loan, title loan, personal loan, or advance loan",OneMain Finance Corporation,0.07647058823529412,0.9540229885057471,0.0,40.0,24.0,0.0003040931993226062,
+Problem with customer service,160,"Money transfer, virtual currency, or money service",JPMORGAN CHASE & CO.,0.10126582278481013,0.925,0.0,41.0,35.0,0.0002796259304115919,0.17142857142857149
+Problem with additional add-on products or services,120,"Payday loan, title loan, personal loan, or advance loan","Affirm Holdings, Inc",0.11864406779661017,0.9666666666666667,0.0,54.0,15.0,0.0002097194478086939,
+Confusing or misleading advertising or marketing,111,Debt or credit management,"Block, Inc.",0.07272727272727272,0.9369369369369369,0.0,15.0,40.0,0.00019399048922304188,-0.625
+Identity theft protection or other monitoring services,95,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,0.1276595744680851,0.968421052631579,0.0,19.0,23.0,0.00016602789618188268,
+Getting a line of credit,87,"Payday loan, title loan, personal loan, or advance loan",WELLS FARGO & COMPANY,0.09195402298850575,0.9540229885057471,0.0,13.0,10.0,0.0001520465996613031,
+Didn't provide services promised,76,Debt or credit management,"Consumer Financial Services Solutions, Inc.",0.10666666666666667,0.881578947368421,0.0,25.0,36.0,0.00013282231694550616,-0.3055555555555556
+Getting a loan,63,Student loan,"Navient Solutions, LLC.",0.09523809523809523,0.9523809523809523,0.0,9.0,11.0,0.00011010271009956431,
+Wrong amount charged or received,56,"Money transfer, virtual currency, or money service","Coinbase, Inc.",0.14285714285714285,1.0,0.0,7.0,15.0,9.786907564405716e-05,
+Charged upfront or unexpected fees,54,Debt or credit management,"John C. Heath, Attorney at Law, PLLC",0.1111111111111111,0.8333333333333334,0.0,11.0,26.0,9.437375151391227e-05,
+Can't contact lender or servicer,49,"Payday loan, title loan, personal loan, or advance loan",Possible Financial Inc,0.02040816326530612,0.8571428571428571,0.0,9.0,13.0,8.563544118855001e-05,
+Can't stop withdrawals from your bank account,48,"Payday loan, title loan, personal loan, or advance loan","Dave Operating, LLC",0.08333333333333333,0.9791666666666666,0.0,16.0,7.0,8.388777912347757e-05,
+Received a loan you didn't apply for,42,"Payday loan, title loan, personal loan, or advance loan","ENOVA INTERNATIONAL, INC.",0.09523809523809523,0.9523809523809523,0.0,3.0,8.0,7.340180673304287e-05,
+Unauthorized withdrawals or charges,38,Debt or credit management,ENCORE CAPITAL GROUP INC.,0.18421052631578946,0.8947368421052632,0.0,10.0,16.0,6.641115847275308e-05,
+Problem adding money,37,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.08108108108108109,1.0,0.0,8.0,8.0,6.466349640768063e-05,
+Vehicle was repossessed or sold the vehicle,32,"Payday loan, title loan, personal loan, or advance loan",CCF Intermediate Holdings LLC,0.0625,0.90625,0.0,5.0,9.0,5.592518608231838e-05,
+Money was taken from your bank account on the wrong day or for the wrong amount,30,"Payday loan, title loan, personal loan, or advance loan",WLCC,0.1,1.0,0.0,2.0,7.0,5.242986195217348e-05,
+Lost or stolen money order,30,"Money transfer, virtual currency, or money service","WESTERN UNION COMPANY, THE",0.13793103448275862,1.0,0.0,11.0,6.0,5.242986195217348e-05,
+Loan payment wasn't credited to your account,24,"Payday loan, title loan, personal loan, or advance loan",CCF Intermediate Holdings LLC,0.16666666666666666,0.875,0.0,5.0,4.0,4.1943889561738786e-05,
+"Was approved for a loan, but didn't receive the money",20,"Payday loan, title loan, personal loan, or advance loan",WLCC,0.05,0.95,0.0,6.0,2.0,3.4953241301448985e-05,
+Advertising,16,Prepaid card,Netspend Corporation,0.3125,1.0,0.0,2.0,4.0,2.796259304115919e-05,
+"Overdraft, savings, or rewards features",13,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.15384615384615385,1.0,0.0,4.0,5.0,2.271960684594184e-05,
+Vehicle was damaged or destroyed the vehicle,12,"Payday loan, title loan, personal loan, or advance loan",OneMain Finance Corporation,0.08333333333333333,1.0,0.0,4.0,0.0,2.0971944780869393e-05,
+Incorrect exchange rate,10,"Money transfer, virtual currency, or money service","Paypal Holdings, Inc",0.1,0.9,0.0,3.0,2.0,1.7476620650724493e-05,
+Issue where my lender is my school,9,Student loan,"Maximus Federal Services, Inc.",0.0,0.7777777777777778,0.0,2.0,2.0,1.5728958585652044e-05,
+Credit limit changed,8,"Payday loan, title loan, personal loan, or advance loan",AMERICAN EXPRESS COMPANY,0.0,1.0,0.0,0.0,3.0,1.3981296520579595e-05,
+Lost or stolen check,8,"Money transfer, virtual currency, or money service",JPMORGAN CHASE & CO.,0.25,1.0,0.0,0.0,0.0,1.3981296520579595e-05,
+Problem with cash advance,8,"Payday loan, title loan, personal loan, or advance loan",DISCOVER BANK,0.25,1.0,0.0,0.0,1.0,1.3981296520579595e-05,
+Excessive fees,7,Credit reporting or other personal consumer reports,"John C. Heath, Attorney at Law, PLLC",0.0,0.8571428571428571,0.0,0.0,0.0,1.2233634455507145e-05,
+Problem with overdraft,6,Prepaid card,Netspend Corporation,0.0,0.8333333333333334,0.0,1.0,2.0,1.0485972390434697e-05,
+Issues with repayment,6,"Payday loan, title loan, personal loan, or advance loan","Round Up Ventures, L.P.",0.16666666666666666,0.8333333333333334,0.0,2.0,2.0,1.0485972390434697e-05,
+Unexpected fees,4,"Payday loan, title loan, personal loan, or advance loan","CreditNinja Lending, LLC",0.0,1.0,0.5,0.0,2.0,6.990648260289798e-06,
+"Was approved for a loan, but didn't receive money",4,"Payday loan, title loan, personal loan, or advance loan","Credit Karma, LLC",0.0,1.0,0.0,1.0,0.0,6.990648260289798e-06,
+Problems receiving the advance,4,"Payday loan, title loan, personal loan, or advance loan",Chime Financial Inc,0.0,1.0,0.0,3.0,0.0,6.990648260289798e-06,
+Issue with income share agreement,2,Student loan,Stratus Financial LLC,0.0,1.0,0.0,0.0,1.0,3.495324130144899e-06,
+Property was damaged or destroyed property,2,"Payday loan, title loan, personal loan, or advance loan","Remitly, Inc.",0.0,1.0,0.0,1.0,1.0,3.495324130144899e-06,
+Problem with credit report or credit score,2,Prepaid card,CAPITAL ONE FINANCIAL CORPORATION,0.0,1.0,1.0,0.0,0.0,3.495324130144899e-06,
+Debanking,1,Checking or savings account,"CITIZENS FINANCIAL GROUP, INC.",0.0,1.0,0.0,1.0,0.0,1.7476620650724494e-06,

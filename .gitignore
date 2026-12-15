@@ -1,0 +1,21 @@
+# The original 6 GB CSV is too big for GitHub; data/complaints/ holds the same rows as Parquet parts
+data/complaints.csv
+*.tmp
+# Downloaded narrative archive (~300 MB); build_real_eval.py fetches it and saves the small test set it needs
+data/external/
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
+
+# Local secrets, if any are ever added
+.env
+.streamlit/secrets.toml
+
+# Hugging Face model cache on Render (filled at build time)
+.hf_cache/
