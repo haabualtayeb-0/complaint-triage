@@ -45,7 +45,15 @@ The agent chains several models, each handling one part of the triage. A complai
 | Sentiment | [cardiffnlp/twitter-roberta-base-sentiment-latest](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest) | Rates the complaint as negative, neutral or positive. |
 | Emotion | [j-hartmann/emotion-english-distilroberta-base](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) | Detects the main emotion, such as anger, fear or sadness. |
 
-## 2. What Is in the Repository
+## 2. Where It Runs
+
+The app currently runs locally only:
+- Server (FastAPI): http://localhost:8000, with interactive API docs at http://localhost:8000/docs
+- Website (Streamlit): http://localhost:8501
+
+It is not deployed yet. The server loads three language models and needs about 2 GB of memory, which is more than free hosting plans (such as Render's 512 MB) provide.
+
+## 3. What Is in the Repository
 
 | Folder or file | What it holds |
 |---|---|
@@ -62,7 +70,7 @@ The agent chains several models, each handling one part of the triage. A complai
 - [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/), downloaded December 2026.
 - The CFPB no longer publishes complaint text, so the text comes from a public archive: [BEE-spoke-data/consumer-finance-complaints](https://huggingface.co/datasets/BEE-spoke-data/consumer-finance-complaints) (free to use, CC0).
 
-## 3. How to Run It on Your Computer
+## 4. How to Run It on Your Computer
 
 You need Python 3.12 or newer.
 
@@ -96,7 +104,7 @@ python pipelines/complaint_map.py
 python pipelines/real_eval.py
 ```
 
-## 4. Limits
+## 5. Limits
 
 All numbers below come from 3,054 real complaints filed after the training data ends, so the models had never seen them.
 
