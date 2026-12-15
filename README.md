@@ -41,10 +41,7 @@ Each answer shows how confident the agent is and what else it considered.
 | Similar complaints | The closest matches among 79,871 real complaints | 600 real complaints |
 | Tone | Two ready-made language models (sentiment, emotion) | Cannot be tested: no labels exist |
 
-## 2. Where It Runs
-TBA
-
-## 3. What Is in the Repository
+## 2. What Is in the Repository
 
 | Folder or file | What it holds |
 |---|---|
@@ -61,7 +58,7 @@ TBA
 - [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/), downloaded December 2026.
 - The CFPB no longer publishes complaint text, so the text comes from a public archive: [BEE-spoke-data/consumer-finance-complaints](https://huggingface.co/datasets/BEE-spoke-data/consumer-finance-complaints) (free to use, CC0).
 
-## 4. How to Run It on Your Computer
+## 3. How to Run It on Your Computer
 
 You need Python 3.12 or newer.
 
@@ -95,7 +92,7 @@ python pipelines/complaint_map.py
 python pipelines/real_eval.py
 ```
 
-## 5. Limits
+## 4. Limits
 
 All numbers below come from 3,054 real complaints filed after the training data ends, so the models had never seen them.
 
