@@ -101,31 +101,31 @@ All numbers below come from 3,054 real complaints filed after the training data 
 
 ### How Accurate It Is
 
-| Prediction | Right first try | Right in top 3 |
-|---|---|---|
-| Product | 89% | 99% |
-| Product, outside credit reporting | 73% | 95% |
-| Issue | 61% | 89% |
-| Company, named in the complaint | 98% | 99% |
-| Company, not named | 27% | 72% |
+| Prediction | Categories | Accuracy | Precision | Recall |
+|---|---|---|---|---|
+| Product | 11 | 89% | 73% | 66% |
+| Issue | 105 | 61% | 31% | 27% |
+| Company | 492 | 48% | 13% | 10% |
+
+Precision and recall are averaged across categories, with each category counting equally. Accuracy is dominated by the most common categories (credit reporting is 70% of complaints), so the averages are lower: they show how the models do on rare categories too.
 
 ### Where It Falls Short
 
-**Uneven data.** Credit reporting makes up about 70% of complaints, so the model knows it best. Smaller products are harder: payday and personal loans are right only 41% of the time, prepaid cards 56%.
+**Uneven data:** Credit reporting makes up about 70% of complaints, so the model knows it best. Smaller products are harder: payday and personal loans are right only 41% of the time, prepaid cards 56%.
 
-**Guessing the company.** Without a company name, the agent does no better than picking the most common company for that product. So we designed the agent to ask the user for the company instead of relying on a guess.
+**Guessing the company:** Without a company name, the agent does no better than picking the most common company for that product. So we designed the agent to ask the user for the company instead of relying on a guess.
 
-**Late answers are rare.** Only 0.5% of complaints get a late answer. The estimate is good at ranking companies by risk, but much weaker when the company is guessed instead of given. Company late rates also lag by about two months, because outcomes take time to be final.
+**Late answers are rare:** Only 0.5% of complaints get a late answer. The estimate is good at ranking companies by risk, but much weaker when the company is guessed instead of given. Company late rates also lag by about two months, because outcomes take time to be final.
 
-**Tone cannot be checked.** Tone comes from sentiment analysis: two ready-made sentiment and emotion models read the complaint as is, with no training on our data. This part is unsupervised, because no one labels complaints by tone, so there is no answer key to test it against. The result describes the wording, but it is not a tested prediction
+**Tone cannot be checked:** Tone comes from sentiment analysis: two ready-made sentiment and emotion models read the complaint as is, with no training on our data. This part is unsupervised, because no one labels complaints by tone, so there is no answer key to test it against. The result describes the wording, but it is not a tested prediction
 
-**Explanations are approximate.** The highlighted sentences show what changed the prediction most when removed. They show what the model relied on, not proof of why the problem happened.
+**Explanations are approximate:** The highlighted sentences show what changed the prediction most when removed. They show what the model relied on, not proof of why the problem happened.
 
-**Older text.** The complaint text runs from 2017 to 2024. New categories (such as "Debt or credit management", added in 2023) and newer wording are not learned.
+**Older text:** The complaint text runs from 2017 to 2024. New categories (such as "Debt or credit management", added in 2023) and newer wording are not learned.
 
-**Who files.** The data only includes people who filed with the CFPB and agreed to share their story, so it may not reflect every consumer.
+**Who files:** The data only includes people who filed with the CFPB and agreed to share their story, so it may not reflect every consumer.
 
-**Scope.** English language support only. 
+**Scope:** English language support only. 
 
 ### What It Is Not
 
