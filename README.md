@@ -107,8 +107,6 @@ All numbers below come from 3,054 real complaints filed after the training data 
 | Issue | 105 | 61% | 31% | 27% |
 | Company | 492 | 48% | 13% | 10% |
 
-Precision and recall are averaged across categories, with each category counting equally. Accuracy is dominated by the most common categories (credit reporting is 70% of complaints), so the averages are lower: they show how the models do on rare categories too.
-
 ### Where It Falls Short
 
 **Uneven data:** Credit reporting makes up about 70% of complaints, so the model knows it best. Smaller products are harder: payday and personal loans are right only 41% of the time, prepaid cards 56%.
