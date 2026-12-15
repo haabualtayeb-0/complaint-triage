@@ -33,13 +33,15 @@ Each answer shows how confident the agent is and what else it considered.
 
 ### The Models
 
-| Step | How it works | Tested on |
-|---|---|---|
-| Product and issue | A text model trained on 221,254 real complaints | 3,054 newer real complaints |
-| Company | The company named in the text; if none, the most likely company for that product and issue | 3.8 million complaints, and the 3,054 real ones |
-| Late answer | CatBoost, using the complaint details and the company's recent late rate | 3.8 million complaints |
-| Similar complaints | The closest matches among 79,871 real complaints | 600 real complaints |
-| Tone | Two ready-made language models (sentiment, emotion) | Cannot be tested: no labels exist |
+| Task | Model | Approach | Evaluation |
+|---|---|---|---|
+| Product, sub-product, issue, sub-issue | [BAAI/bge-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5) embeddings + multilayer perceptron (PyTorch) | 768-dimensional sentence embeddings feed a network with one hidden layer (1,024 units, dropout 0.5) and four softmax output heads. Trained on 221,254 complaints (2017–2022), early stopping on a later time period, temperature-scaled for calibrated confidence. | 3,054 held-out complaints filed after the training period |
+| Company routing | Rule-based entity matching + hierarchical Bayesian model | Company names and aliases in the text are matched first. Otherwise, P(company \| product, sub-product, issue, sub-issue) is estimated from the last 12 months of complaints, with each level smoothed toward its parent. | 3.8M complaints and the 3,054 held-out complaints |
+| Late-response risk | [CatBoost](https://catboost.ai) gradient-boosted trees | Categorical complaint fields (product, issue, company, state, channel, tags) plus each company's rolling late-response rate over 120 and 365 days, lagged 60 days to avoid leakage. Depth 6, early stopping. | 3.8M complaints, time-based split |
+| Explanation | Occlusion analysis | Each sentence or phrase is removed in turn; the drop in predicted probability measures how much it drove the result. | — |
+| Similar complaints | k-nearest neighbors + t-SNE | Cosine similarity on bge embeddings over 79,871 complaints; a t-SNE projection of 19,711 of them forms the map. | 600 held-out complaints |
+| Sentiment | [cardiffnlp/twitter-roberta-base-sentiment-latest](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest) | Pretrained RoBERTa, used without fine-tuning. | Unsupervised: no tone labels exist |
+| Emotion | [j-hartmann/emotion-english-distilroberta-base](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) | Pretrained DistilRoBERTa, used without fine-tuning. | Unsupervised: no tone labels exist |
 
 ## 2. What Is in the Repository
 
