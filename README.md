@@ -33,15 +33,17 @@ Each answer shows how confident the agent is and what else it considered.
 
 ### The Models
 
-| Task | Model |
-|---|---|
-| Product, sub-product, issue, sub-issue | [BAAI/bge-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5) embeddings + multilayer perceptron (PyTorch) |
-| Company routing | Rule-based entity matching + hierarchical Bayesian model |
-| Late-response risk | [CatBoost](https://catboost.ai) gradient-boosted trees |
-| Explanation | Occlusion analysis |
-| Similar complaints | k-nearest neighbors + t-SNE |
-| Sentiment | [cardiffnlp/twitter-roberta-base-sentiment-latest](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest) |
-| Emotion | [j-hartmann/emotion-english-distilroberta-base](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) |
+The agent chains several models, each handling one part of the triage. A complaint is first turned into a numeric representation of its meaning, which drives classification, explanation and the similarity search; routing, risk and tone models then build on that result.
+
+| Task | Model | Role |
+|---|---|---|
+| Product, Sub-Product, Issue, Sub-Issue | [BAAI/bge-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5) Embeddings + Multilayer Perceptron (PyTorch) | Reads the complaint and assigns it to the CFPB's categories, with a calibrated confidence for each. |
+| Company Routing | Rule-Based Entity Matching + Hierarchical Bayesian Model | Uses the company named in the text; otherwise ranks the companies most often linked to that product and issue. |
+| Late-Response Risk | [CatBoost](https://catboost.ai) Gradient-Boosted Trees | Estimates the chance the company answers late, based on the complaint and the company's recent track record. |
+| Explanation | Occlusion Analysis | Removes one sentence at a time to find which parts of the text drove the prediction. |
+| Similar Complaints | K-Nearest Neighbors + t-SNE | Finds past complaints with the closest meaning and places them on a 2D map. |
+| Sentiment | [cardiffnlp/twitter-roberta-base-sentiment-latest](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest) | Rates the complaint as negative, neutral or positive. |
+| Emotion | [j-hartmann/emotion-english-distilroberta-base](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) | Detects the main emotion, such as anger, fear or sadness. |
 
 ## 2. What Is in the Repository
 
