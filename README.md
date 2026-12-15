@@ -101,13 +101,13 @@ All numbers below come from 3,054 real complaints filed after the training data 
 
 ### How Accurate It Is
 
-| Prediction | Right first try | Right in top 3 | Compared with |
-|---|---|---|---|
-| Product | 89% | 99% | 70% by always guessing "credit reporting" |
-| Product, outside credit reporting | 73% | 95% | |
-| Issue | 61% | 89% | |
-| Company, named in the complaint | 98% | 99% | |
-| Company, not named | 27% | 72% | 26% by guessing the most common company |
+| Prediction | Right first try | Right in top 3 |
+|---|---|---|
+| Product | 89% | 99% |
+| Product, outside credit reporting | 73% | 95% |
+| Issue | 61% | 89% |
+| Company, named in the complaint | 98% | 99% |
+| Company, not named | 27% | 72% |
 
 ### Where It Falls Short
 
