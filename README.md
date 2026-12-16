@@ -140,9 +140,9 @@ The results are estimates to guide a person, not legal or financial advice. The 
 
 I used Claude Code (Anthropic) as an assistant throughout the project in the following areas:
 
-- **README:** drafting and editing this document, and checking its numbers against the saved results.
-- **Design:** choosing the color palette and visual style of the Streamlit app, including accessible, colorblind-safe colors.
+- **README:** Drafting and editing this document, and checking its numbers against the saved results.
+- **Design:** Choosing the color palette and visual style of the Streamlit app, including accessible, colorblind-safe colors.
 - **Code:** Helping me debug the data pipelines, the FastAPI server and the Streamlit client.
-- **Testing:** checking that the app runs from a fresh clone and the README instructions.
+- **Testing:** Checking that the app runs from a fresh clone and the README instructions.
 
 The app also relies on pretrained models from Hugging Face: BAAI/bge-base-en-v1.5 for text embeddings, and cardiffnlp/twitter-roberta-base-sentiment-latest and j-hartmann/emotion-english-distilroberta-base for tone. These run as part of the app and were not trained by me.
