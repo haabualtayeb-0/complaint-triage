@@ -51,8 +51,6 @@ The app currently runs locally only:
 - Server (FastAPI): http://localhost:8000, with interactive API docs at http://localhost:8000/docs
 - Website (Streamlit): http://localhost:8501
 
-It is not deployed yet. The server loads three language models and needs about 2 GB of memory, which is more than free hosting plans (such as Render's 512 MB) provide.
-
 ## 3. What Is in the Repository
 
 | Folder or file | What it holds |
@@ -137,3 +135,14 @@ All numbers below come from 3,054 real complaints filed after the training data 
 ### What It Is Not
 
 The results are estimates to guide a person, not legal or financial advice. The app does not file anything with the CFPB.
+
+## 6. AI Use
+
+I used Claude Code (Anthropic) as an assistant throughout the project.
+
+- **README:** drafting and editing this document, and checking its numbers against the saved results.
+- **Design:** choosing the color palette and visual style of the Streamlit app, including accessible, colorblind-safe colors.
+- **Code:** debugging the data pipelines, the FastAPI server and the Streamlit client when bugs arise.
+- **Testing:** checking that the app runs from a fresh clone and testing the interface in a browser.
+
+The app also relies on pretrained models from Hugging Face: BAAI/bge-base-en-v1.5 for text embeddings, and cardiffnlp/twitter-roberta-base-sentiment-latest and j-hartmann/emotion-english-distilroberta-base for tone. These run as part of the app and were not trained by me.
